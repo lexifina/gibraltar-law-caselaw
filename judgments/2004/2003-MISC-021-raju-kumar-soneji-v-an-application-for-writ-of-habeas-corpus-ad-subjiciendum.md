@@ -1,0 +1,63 @@
+---
+court: "Supreme Court of Gibraltar"
+date: 2004-06-16
+number: "2003/MISC/021"
+url: "https://www.gcs.gov.gi/judgments/raju-kumar-soneji-v-an-application-for-writ-of-habeas-corpus-ad-subjiciendum-380"
+source: "Gibraltar Courts Service, gcs.gov.gi/judgments"
+title: "Raju Kumar Soneji v An Application for Writ of Habeas Corpus ad Subjiciendum"
+pdf: "https://www.gcs.gov.gi/uploads/judgments/supremecourt/2004/in_the_matter_of_raju_kumar_soneji_v_in_the_matter_of_an_application_for_writ_of_habeas_corpus_ad_subjiciendum.pdf"
+text_source: "text layer of the judgment PDF (Gibraltar Courts Service)"
+---
+
+# Raju Kumar Soneji v An Application for Writ of Habeas Corpus ad Subjiciendum
+
+Supreme Court of Gibraltar, 2004-06-16
+
+IN THE SUPREME COURT OF GIBRALTAR
+2003 Misc No 21
+In the Matter of Raju Kumar Soneji (Applicant) -and-
+In the Matter of an Application for Writ of Habeas Corpus ad Subjiciendum
+Mr Charles Gomez for the applicant HM Attorney-General with Ms Karina Khubchand for the Government of the United Kingdom
+RULING
+IN COURT
+SCHOFIELD, CJ: It has been agreed between the parties that argument should be heard, and a decision made, on a discrete, short, point in the event that it may save the time and expense of preparation for, and argument on, the main issues.
+On 14th March, 2000, a request was received from HM Customs and Excise in the United Kingdom for the extradition of Raju Kumar Soneji ("the applicant") on eighteen separate charges. For the purposes of this application I need not recite or even consider the charges and it is sufficient to record that the applicant is alleged to have been involved in laundering the proceeds of drug trafficking. The request was issued under the Fugitive Offenders Act, 1967, ("the 1967 Act") as extended to Gibraltar by the Fugitive Offenders (Gibraltar) Order, 1967 ("the 1967 Order"). On 31st March, 2000, the Governor issued an authority to proceed pursuant to section 5 of the 1967 Act. On 1st June,
+
+
+2 2000, the Stipendiary Magistrate issued a warrant for the arrest of the applicant pursuant to section 6(1)(a) of the 1967 Act.
+The applicant was arrested on the warrant and eventually the Magistrate fixed the hearing for 27th June, 2003. Clearly there were delays and adjournments from the date the warrant was executed to the date fixed for hearing, but these are not relevant to this application. However, during these delays an event occurred which changed the course of the proceedings, and which has led to the arguments in this application.
+On 16th August, 2002, the Extradition (Overseas Territories) Order, 2002, ("the 2002 Order") was passed. By schedule 5 of the 2002 Order the 1967 Order was revoked. The 2002 Order extended parts of the English Extradition Act, 1989, to certain overseas territories but Gibraltar was excluded from the list. The effect of the 2002 Order was to remove all extradition arrangements between Gibraltar and the United Kingdom. However, by section 3(2) of the 2002 Order the revocation of the 1967 Order:
+"... shall not have effect in relation to any case in which a warrant of arrest, whether issued on receipt of an authority to proceed or a provisional warrant, has been issued before 16th August 2002."
+In this case the warrant of arrest, issued on receipt of an authority to proceed, was issued on 1st June, 2000, and so the revocation of the 1967 Order did not affect the proceedings against the applicant.
+On 16th December, 2002, the Governor assented to the Fugitive Offenders Ordinance ("the 2002 Ordinance") passed by the Gibraltar Legislature. The 2002 Ordinance is in identical terms to the 1967 Act.
+On 14th May, 2003, the Governor issued a new authority to proceed against the applicant. There had been no new request from the Government of the United Kingdom and the new authority to proceed was in identical terms to the
+
+
+3 authority to proceed issued on 31st March, 2000, save that it was issued under the 2002 Ordinance rather than the 1967 Order and Act. When the matter came for hearing before the Stipendiary Magistrate on 27th June, 2003, the Attorney-General applied to discontinue proceedings under the Order and Act of 1967 and produced the authority to proceed issued by the Governor under the 2002 Ordinance. The Stipendiary Magistrate discharged the applicant on the original warrant and the applicant was re-arrested on the back of the authority issued under the 2002 Ordinance. Committal proceedings were conducted and the applicant was, on 15th July, 2003, committed on nine of the eighteen charges and discharged on the remaining nine charges.
+The short point taken by Mr Gomez for the applicant is that as the warrant for the arrest of the applicant was issued before 16th August, 2002, the proceedings were being conducted under the 1967 Act and should have continued to be so conducted. By section 3(2) of the 2002 Order the case was one which was covered by the 1967 Order and therefore the second authority to proceed, purportedly issued under the 2002 Ordinance, was a nullity. Inherent is his argument is the point that the 2002 Ordinance can not apply to a case which comes within the transitional provisions of the 1967 Order, ie section 3(2).
+There is ample authority for Mr Gomez' argument that if the authority to proceed was issued under the wrong enactment then the authority, and all proceedings conducted on the back of it, are null and void and the applicant is entitled to be discharged. The Attorney-General does not seek to argue otherwise. His argument is that the 2002 Ordinance is applicable to this case by virtue of section 19 of the Ordinance, which provides:-
+"19. This Ordinance applies to offences committed before as well as after its coming into force."
+
+
+4 The Attorney-General concedes that he could have continued with proceedings under the first authority to proceed but argues that both the 1967 Order and the 2002 Ordinance apply to this case and that there was nothing to prevent the Governor from issuing the authority to proceed under the 2002 Ordinance despite the validity of his earlier authority issued under the 1967 Order. In short, that the 1967 Order and the 2002 Ordinance are contemporaneously in force in the circumstances of this case and the Governor validly chose to issue an authority to proceed under the latter provision.
+I have been referred to the Hong Kong decision of Eng Sui-Hang, Johnny v Government of the United States of America. In the High Court the proceedings are reported at [1990] 2 HKLR 564. Before Jones J was an application for habeas corpus by a respondent against whom two warrants of committal had been made under the Extradition Act, 1870. This Act was repealed by the Extradition Act, 1989, which came into force on 28th September, 1989. Before the repeal of the 1870 Act the magistrate had issued two provisional warrants under the Act and the respondent was remanded in custody pending a request by the Government of the United States of America. Such request was forthcoming and on 13th October, 1989, the Governor issued an authority to proceed and proceedings were continued under the 1870 Act despite its repeal and despite the fact that the 1989 Act had come into force before the authority to proceed was issued. There were no transitional provisions contained in the 1989 Act. Jones J held that the provisional warrant for arrest issued prior to the change in the law was quite separate from the subsequent extradition proceedings and could not be a basis for proceedings continuing under the 1870 Act. That the authority of the Governor was unlawful and all subsequent proceedings, including the warrants of committal, were a nullity.
+This case had a sequel in the Hong Kong Court of Appeal, reported at [1991] 2HKLR 502. The decision of Jones J was delivered on 22nd June, 1990. As proceedings were ongoing in the action before him, on 25th May, 1990, the
+
+
+5 Governor issued an authority to proceed under the 1989 Act. When the respondent was discharged by Jones J on 22nd June, 1990, he was re-arrested under a warrant granted on the back of the second authority to proceed issued on 25th May, 1990. It was held by the Court of Appeal that an authority to proceed could be issued by the Governor during the currency of an existing authority and a fugitive need not be discharged before the second authority is issued. Furthermore, that the second authority was not a contingent authority but an alternative one issued by the Governor to "hedge his bets" after doubts about the earlier authority had been raised. It is interesting to note that the Court of Appeal followed the House of Lords decision in In re Rees [1986] 1 AC 937 in which it was held that an authority to proceed could be issued during the currency of an existing authority without any further requisition by the requesting state.
+In the instant case, therefore, it seems to me that there was nothing wrong with the Governor issuing the authority to proceed on the 14th May, 2003, or the proceedings being conducted on the strength of that authority (and this despite the fact that there had been an earlier authority issued and no further requisition by the United Kingdom Government) provided that the 2002 Ordinance applied to the case against the applicant. The point at issue here is whether the proceedings against the applicant could be conducted under either the 1967 Order (which undoubtedly applied to this case) or the 2002 Ordinance, at the Governor's discretion.
+Was it the intention of the Gibraltar Legislature, when it passed the 2002 Ordinance, that there should be in place contemporaneously two separate extradition procedures which applied to a case such as this? I must say that when the question was first posed I felt it was unlikely that such would be the case but I can find nothing in the 2002 Ordinance which appears to restrict its application. It appears to apply to every case where a request is made by an appropriate country or territory and which otherwise satisfies the requirements of the Ordinance. Section 19 (supra) does not limit the effect of the 2002
+
+
+6 Ordinance to cases where the requisition is made after its coming into force. Section 6 of the Ordinance deals with the procedure to be followed on the receipt of a request in the following terms:-
+"6.(1) Subject to the provisions of this Ordinance relating to provisional warrants, a person shall not be dealt with thereunder except in pursuance of an order of the Governor (in this Ordinance referred to as an authority to proceed), issued in pursuance of a request made to the Governor by or on behalf of the Government, in the case of the United Kingdom or the Republic of Ireland or a designated Commonwealth country, or the Governor in the case of a United Kingdom dependency, of the country in which the person to be returned is accused or was convicted.
+(2) There shall be furnished with any request made for the purpose of this section on behalf of any country -
+(a) in the case of a person accused of an offence, a warrant for his arrest issued in that country;
+(b) in the case of a person unlawfully at large after conviction of an offence, a certificate of the conviction and sentence in that country, and a statement of the amount if any of that sentence which has been served,
+together (in each case) with particulars of the person whose return is requested and of the facts upon which and the law under which he is accused or was convicted, and evidence sufficient to justify the issue of a warrant for his arrest under section 7 of this Ordinance.
+(3) On receipt of which a request the Governor may issue an authority to proceed unless it appears to him that an order for the return of the person concerned could not lawfully be made, or would not in fact be made, in accordance with the provisions of this Ordinance."
+There is nothing in section 6 which suggests that the power to issue an authority to proceed is limited to cases where the request was made after the commencement date of the Ordinance. There is nothing to suggest that is limited to cases which fall outside the transitional provisions contained in section 3(2) of the 2002 Order. In my judgment it was the intention of the Gibraltar Legislature that the 2002 Ordinance should apply to every case where
+
+
+7 an appropriate request is made, whether the request was made before or has been made after the commencement date of the Ordinance. I have been referred to no authority which suggests that it is not possible for the Gibraltar Legislature to enact legislation which overlaps, and provides contemporaneous procedures to, an Order in Council. It follows that I dismiss this preliminary point.
+D Schofield Chief Justice 16 June 2004
