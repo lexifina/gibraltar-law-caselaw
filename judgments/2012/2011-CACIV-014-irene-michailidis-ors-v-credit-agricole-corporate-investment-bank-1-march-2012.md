@@ -1,0 +1,99 @@
+---
+court: "Court of Appeal of Gibraltar"
+date: 2012-03-01
+number: "2011/CACIV/014"
+url: "https://www.gcs.gov.gi/judgments/irene-michailidis-ors-v-credit-agricole-corporate-investment-bank-1-march-2012-35"
+source: "Gibraltar Courts Service, gcs.gov.gi/judgments"
+title: "Irene Michailidis & ORS v Credit Agricole Corporate & Investment Bank 1 March 2012"
+pdf: "https://www.gcs.gov.gi/uploads/judgments/coa/2012/irene_michailidis_and_ors_v_credit_agricole_corporate_and_investment_bank_1_march_2012.pdf"
+text_source: "text layer of the judgment PDF (Gibraltar Courts Service)"
+---
+
+# Irene Michailidis & ORS v Credit Agricole Corporate & Investment Bank 1 March 2012
+
+Court of Appeal of Gibraltar, 2012-03-01
+
+IN THE COURT OF APPEAL FOR GIBRALTAR Civil Appeal No 14 of 2011
+BETWEEN:
+(1) Irene Michailidis (2) Jonathan Guy Anthony Phillips (suing as Administrator of the Estate of Christo Michailidis)
+Appellants -and-
+Credit Agricole Corporate and Investment Bank (a company incorporated under the laws of the Republic of France)
+Respondent
+The judgment of Sir William Aldous, JA
+1. This appeal is by the claimants Irene Michailidis and Jonathan Phillips against the refusal by the Chief Justice on 6th December 2011 to allow amendment to the Particulars of Claim. The proposed amendments seek to add two new sub-paragraphs to the particulars of paragraph 35.
+2. Before coming to the amendments I must set out briefly the factual background.
+3. A Mr Symes and the late Christo Michailidis were partners in a successful business trading in antiquities. They also shared a home at 1/3 Seymour Walk, London SW10. Seymour Walk was owned by an Isle of Man trust of which Christo was the settlor. Christo died in a tragic accident on 5th July 1999. The first appellant is Christo’s mother and the second is the administrator of his English estate. Over a period of time and many years before his death Christo had formed a collection of art deco furniture by the renowned designer Eileen Gray. I will refer to that as “the collection”. The Michailidis family was, and is, wealthy and the funds for the collection’s acquisitions were provided by Christo’s father, the late Alexander Michailidis. It was kept at Seymour Walk. At some
+
+
+2 time after Christo’s death Mr Symes decided to cheat the Michailidis family out of Christo’s share of the entire partnership and of all the family’s assets held at Seymour Walk. In the spring of 2000, Mr Symes clandestinely removed the collection from Seymour Walk. It was very valuable and he sold it through a dealer in Paris, Monsieur Vallois, for US $15,000,000, but in evidence to the English Court he lied about this and said that it had only been sold for about US $4,000,000. Of the sum of US $15,000,000 approximately US $10,400,000 was transferred to a bank in Liechtenstein whereafter, as the appellants claim, appropriate laundering it found its way to the respondent’s Gibraltar branch, for the account of a newly formed BVI company called Lombardi, of which Mr Symes was the beneficial owner. These funds were then used to provide what the respondent bank referred to as a “silent guarantee” for a loan of equivalent amount by the respondent’s London branch to a UK company called Robin Symes Ltd (RSL). It is the appellants’ case that it was obvious that the arrangement was an attempt by Mr Symes to hide the fact that the loan from the respondent’s branch shown in RSL’s books was in fact backed by cash assets in Gibraltar.
+4. The claim as originally pleaded depended upon the appellants establishing title to the collection. They sought summary judgment which was ultimately refused by the Privy Council. That issue was then tried by the Chief Justice who held in his judgment of 11th November 2011 that the first claimant had been the owner of the collection. He also tried what was referred to as the “money trail”. He held that the $10,00,000 that went into the respondent’s branch in Gibraltar was part of the proceeds of sale.
+5. Thus the essential issue left for trial concerns the appellants’ right to recover the money from the respondent bank.
+6. To establish their claim they plead in paragraph 33 of their re-reamendmended Particulars of Claim that the respondent dishonestly assisted Mr Symes in his breach of trust and further or alternatively appropriated for its own use the money knowing or being reckless that the
+
+
+3 sum represented monies held by Mr Symes on trust for the appellants. The dishonesty and or recklessness is said to be apparent or to be inferred from particulars given in paragraph 35.
+7. On 14th July 2011 the appellants’ solicitors wrote to the respondent’s solicitors enclosing a proposed re-re-re-amendment to the Particulars of Claim. The amendments were said to arise from witness statements that had been served. On 22nd July 2011 the respondent’s solicitors wrote stating that they were instructed not to agree to the amendments. There followed an application to the Chief Justice for permission to amend which was heard shortly before the first day of the hearing due on 16th January 2012.
+8. The judge refused leave to amend. He accepted that in general amendments should be allowed but here there had been no basis in the evidence for the grounds alleged. The appellants appealed and therefore the case had to be adjourned.
+9. To put the amendments in context I need to set out the sub-paragraph, which appears before them.
+10. In paragraph 33 of the Particulars of Claim the appellants allege that between June 2000 and 13th August 2001 the respondent dishonestly assisted Mr Symes in his application in breach of trust for the benefit of Robin Symes Ltd of $10.3m representing the collection which he had held as trustee for the first or the second and third appellants. In paragraph 35 it is alleged as follows –
+“35. For the purposes of paragraphs 33 and/or 34 above the defendant’s dishonesty and/or recklessness is apparent, or is to be inferred, from the following: …”
+There follows particulars of that allegation. Sub-paragraph 21 is in these terms –
+
+
+4 “(21) Despite all of the foregoing and its knowledge of the 1995 Ordinance and the Guidelines the defendant chose to make no inquiries at all regarding the source of the guarantee deposit and chose instead simply to rely on the introduction of a Geneva lawyer Maitre Edmond Tavernier (who was at all material times a director of the defendant’s Geneva branch), but without making any inquiries of Maitre Tavernier as to what he knew of Mr Symes and the source and/or basis of his knowledge when in fact –
+(a) Maitre Tavernier’s introduction was worthless for the purpose of complying with the Guidelines as he had not then known Mr Symes for long and in any event,
+(b) As Mr Symes’ lawyer who was at that time orchestrating Mr Symes’ change of residence to Switzerland as part of a deliberate plan to seize total control of Christ Michailidis’ share in the partnership and the Michailidis family collection of antiquities and put himself beyond the reach (in all practical terms) of the English Courts, Maitre Tavernier would have been privy to the purpose and intended use of Lombardi and Pataco and the facts and matters underlying the aforesaid transactions; and proper inquiries would have revealed the same.”
+There follows the proposed amendments which are as follows –
+“(22) Further, and in any event, Maitre Edmund Tavernier was at all material times a director of the defendant’s Geneva subsidiary. When considering the proposed transaction the defendant’s staff did not make the inquiries that they would otherwise have made on the basis that it had been introduced to the defendant by Maitre Tavernier as one of its directors. By so doing the defendant treated Maitre Tavernier as though he was one of its own directors and, moreover, the director responsible for vetting the transactions. As such all his knowledge of the matters pleaded herein is to be attributed to the defendant.
+(23) Maitre Tavernier had full knowledge of the provenance of the money deposited as aforesaid with the defendant in that he had personally advised Mr Symes with regard to the sale of the collection and had then orchestrated on Mr Symes’ behalf the said laundering of its proceeds before such proceeds were deposited with the defendant.”
+Those amendments are said to be derived from certain evidence in witness
+statements.
+
+
+5 12. First the witness statement of Guillaume de la Borde Caumont who is
+a banker in Switzerland. He is currently head of business development of
+the Faisal Private Bank in Geneva. He joined the respondent group in
+1988 after having worked amongst other places in the Parabas Bank in
+Switzerland. He was at the time the Senior Vice President responsible for
+international trade at the respondent. In paragraph 4 he said –
+“4. I do not remember the details of the transaction which is the subject of this claim although I confirm that as head of private banking I would have decided on the opening of the account. It was Maitre Tavernier who introduced the customer to the bank. Maitre Tavernier had a good reputation in Geneva and was known as a lawyer who acted for well-known clients. I recall that Maitre Tavernier had previously introduced other customers to the bank and, as far as I know, the bank never had any problems with his referrals.
+5. I recall that Maitre Tavernier introduced Mr Robin Symes as a well-known art dealer who he knew well and was a client of his. I therefore considered this introduction to carry considerable weight. Far from being known as a trafficker of stolen goods as is now being alleged Mr Symes was at the time of the account opening a reputable art dealer who dealt with top museums worldwide. I therefore had no reason to doubt that he was anything but a good customer who had been well introduced. In my view, top museums would hardly deal with disreputable types. Overall, I must have met Mr Symes two or three times either in London, Geneva or both places, although I could probably not recognise him now. Mr Symes had been introduced to me as someone who was planning to retire and move to Switzerland if he was not already resident there. I seem to recall that I had been told either by Mr Symes or Mr Tavernier that Mr Symes had a high net worth and was planning on selling the antiquities which were being pledged to the bank when he retired and that he would be investing the proceeds of sale. I therefore agreed to commence what I expected would be an ongoing banking relationship with the bank managing the proceeds for Mr Symes once the sales would have taken place.”
+13. Next is the witness statement of James Canepa who was at the time
+the Credit and Compliance Manager of the respondent. In paragraph 6 of
+his witness statement he said –
+“6. I have been shown the documents concerning the Gibraltar end of this transaction by both the claimants’ and defendants’ lawyers
+
+
+6 who have both interviewed me. I do not recall this specific transaction although the forms used are familiar to me as they are the ones which I drafted when I joined the bank. The ‘Application to Establish a Relationship with a Company’ was a standard form which was filled in by the front office and would then be handed to me. Equally, the ‘Certificate of Beneficial Ownership’ which was provided by the Corporate Director of the company for whom the bank opened an account was in standard form and it was not unusual at that time to receive confirmation on this basis. I also note that I sent the KYC form to the Swiss lawyer who ultimately introduced the customer for completion. This strikes me as unremarkable and consistent with way things were handled at the time. The fact that the ‘Letter of Introduction’ came from the head of private banking in London (and in turn introduced by somebody described by him as” a prominent lawyer in Geneva” who was also a member of the board of the Swiss subsidiary) and the fact that the credit committee in Paris had approved the transaction would have meant that, as far as the management of the Gibraltar branch and I were concerned, the transaction was ‘a goer’. This is probably why the management of the Gibraltar branch and I were happy to proceed with fax copies with originals to follow (which I later pursued) and why it appears that the management of the Gibraltar branch and I felt comfortable with the transaction proceeding. Although I cannot actually recall, I expect that it was against this background that the fact that the remitting bank referred to the funds having been sent by ‘one of our clients’ and giving their client account number but not name (which was not unusual at that time) did not cause us concern.”
+14. Finally there is the witness statement of Margaret Garner who was at
+the time employed as an in-house lawyer at the London branch of the
+respondent. She was originally the only lawyer in the legal department.
+In paragraph 5 she said –
+“5. I don’t remember the details of the transaction which has led to this claim as I was involved in hundreds of private banking transactions over the years (as MLRO I would have had to sign off on the opening of new accounts) and this transaction took place some time ago. There are however some things which I do remember about it. I recall that at the initial stages when the opening of the account was being considered, I spoke to Mr Tavernier who was Mr Symes’ lawyer on the telephone. I was anxious to do things correctly and rang Mr Tavernier to request more information which I felt was necessary for the opening of the account. I cannot recall what the information which I was after was but I do remember that my request upset Mr Tavernier who did not appear to understand my role within the bank or why further information was required and he left me with a clear impression that he knew Mr Symes extremely
+
+
+7 well. I stood my ground and Mr Tavernier produced the additional information which I was requesting.”
+15. Mr Steinfeld QC who appeared for the appellants drew to our attention the general principles to be applied when considering whether to grant permission to amend. In general amendment should be allowed so that the real dispute between the parties can be adjudicated upon provided that any prejudice to the other party caused by the amendment can be compensated for in costs, and the public interest and the administration of justice is not significantly harmed. That is of course qualified by the need that the amendments themselves must have some prospect of success, that is to say some chance of success. That prospect must be real in that the Court will disregard prospects which are false, fanciful or imaginary. The case must be better than a merely arguable case. However, the applicant is not required to show that his case will probably succeed to trial. A case may be held to have “a real prospect” of success even if it is improbable.
+16. Mr Steinfeld also reminded us that it is not the task of the Court at this time to try to decide issues of fact and law: providing that the allegations plead a case which is not false, fanciful or imaginary the amendment should be allowed.
+17. It appears that there was a submission before the judge that the amendments were so late that it was not right that they should be allowed. Of course, a late request for amendment should be examined with care. However, the timing does not in this case preclude leave to amend if the amendments are otherwise proper. First, the issue concerns money and further delay does not seem to prejudice either party. Second, the hearing has now been adjourned so there is plenty of time for both parties to prepare. And, third, I cannot see that there is any prejudice to the respondent by the failure to plead earlier the matters sought to be raised.
+18. Mr Mowschenson QC who appeared for the respondent attacked the proposed amendments on two bases. First, he submitted that the
+
+
+8 amendments were unclear and second that even if they are understood to have the meaning now suggested by the appellants, there is no basis for them in fact or law. There was, he submitted, no real prospect of the allegations succeeding.
+19. I have come to the conclusion that there is substance in both those attacks. Mr Steinfeld when opening his appeal enunciated the legal basis relied on as –
+“If a company has a duty to investigate matters and leaves it to somebody to do it on its behalf then that person is treated as the company’s agent for that purpose and his knowledge will be attributed to the company.”
+In support he drew to our attention this passage from the judgment of Hoffmann LJ in El Ajou v Dollar Holdings plc [1994] 2 AER 685 at 702J –
+“Secondly, there are cases in which the principal has a duty to investigate or to make disclosure. The duty to investigate may arise in many circumstances, ranging from an owner’s duty to inquire about the vicious tendencies of his dog (Baldwin v Casella [1872] LR 7 Exch 325 at 326 – 327) to a duty of a purchaser of land to investigate the title. Or there may be something about a transaction by which the principal is ‘put on inquiry’. If the principal employs an agent to discharge such a duty, the knowledge of the agent will be imputed to him.”
+20. Applying that principle to this case, I understand that it is suggested that the amendments infer an allegation that the respondent left it to Maitre Tavernier to investigate and therefore he is to be treated as its agent with the result that all his knowledge is to be attributed to the respondent.
+21. If the proposed amendment is intended to allege attribution of knowledge of Maitre Tavernier to the respondent because he should be treated as an agent, it is surprising that the word agent does not appear. I cannot accept the submission that the words “By so doing the defendant
+
+
+9 treated Maitre Tavernier as though he was one of its own directors” as inferring agency. The amendment does not properly, as it should, plead the case that is intended to be argued.
+22. Further the pleading is illogical. It is sought to be alleged that the respondent did not make inquiries because of the introduction by Maitre Tavernier who is a director of its subsidiary. Assuming that to be true, it does not follow that Maitre Tavernier should be treated as though he was one of its own directors. The failure to make inquiries may have resulted from many factors including that Maitre Tavernier was a director of a subsidiary and provided the introduction.
+23. The evidence, which is said to provide a foundation for the allegation of attribution, falls short of that. It shows that Maitre Tavernier introduced Mr Symes and provided information as to his standing. Maitre Tavernier is said to be a distinguished lawyer who was acting for Mr Symes and was a director of a subsidiary company of the respondent. It is not said that the respondent left the enquires to him nor that he was acting as an agent nor as a director of the respondent. To the contrary the respondent seems to have gathered information from what it believed was a reliable source. The respondent may have been over impressed by Maitre Tavernier but that does not mean they left the enquires to him such that he was deemed to be an agent.
+24. I accept, as Mr Steinfeld submitted, that the respondent relied on statements made by Maitre Tavernier, but that cannot provide a basis for an allegation that he was acting as an agent. Further there is nothing in the evidence to show he was treated as a director of the respondent. It was the evidence that the respondent made enquires and they believed, perhaps mistakenly, that what they did was appropriate having regard to the quality of the information obtained.
+25. I conclude that the appeal should be dismissed.
+
+
+10 Aldous, JA I agree. Parker, JA I also agree. Kennedy, P
+Date:
