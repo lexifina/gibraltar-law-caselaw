@@ -1,0 +1,3 @@
+# How this repository was made
+
+Built by Lexifina's gicaselaw scripts: fetch.py reads the Gibraltar Courts Service judgment register (gcs.gov.gi/judgments, per court) and the full list of the Gibraltar Law Reports (gibraltarlaws.gov.gi/judgments), opens each judgment page, downloads its PDF and keeps the PDF's text layer (pdftotext; the PDF is deleted; no OCR), one request every 3-5 s; Privy Council judgments on appeal from Gibraltar come from jcpc.uk. build.py joins a reported judgment to its register entry (neutral citation, else day and party name), writes one file and one commit per decision in date-of-judgment order and leaves out protected matters. To check a decision, open the URL in its `Source:` trailer.
